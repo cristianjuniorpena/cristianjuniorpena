@@ -26,7 +26,6 @@ Atualmente, estou construindo meu conhecimento por meio de projetos pessoais e e
 **Testes e ferramentas**
 - Pytest
 - Git e GitHub
-- Docker (em aprendizado)
 
 **Outros conhecimentos**
 - React
@@ -74,11 +73,22 @@ Busco uma oportunidade para iniciar e desenvolver minha carreira na área de tec
 Valorizo o aprendizado contínuo, a colaboração em equipe e a resolução de problemas. Para isso apresento proatividade e boa comunicação
 
 ## Contato
-<div align='center'> 
-  
-  [![LinkedIn](https://shields.io)](https://www.linkedin.com/in/cristian-junior-pena-ferreira-2a266b36a/)
-  [![GitHub](https://shields.io)](https://github.com/cristianjuniorpena)
-  [![WhatsApp](https://shields.io)](https://wa.me/5543984284336)
-  [![E-mail](https://shields.io)](mailto:cristianjuniorpena@gmail.com)
 
+<div align="center">
+  <a href="https://www.linkedin.com/in/cristian-junior-pena-ferreira-2a266b36a/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/cristianjuniorpena">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://wa.me/5543984284336">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:cristianjuniorpena@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </div>
+
